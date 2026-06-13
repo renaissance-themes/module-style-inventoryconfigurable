@@ -1,0 +1,13 @@
+/* Vanilla/blank: Magento_InventoryConfigurableProductFrontendUi module CSS.
+   The vendor module ships this at MODULE level (no blank theme override):
+   vendor/magento/module-inventory-configurable-product-frontend-ui/view/
+   frontend/web/css/source/_module.less. One rule: hide the MSI
+   "Available Qty per variation" placeholder inside the PDP stock/SKU block
+   until/unless the swatch JS reveals it.
+   Matches the compiled pub/static/frontend/Magento/blank styles-m.css. */
+@layer modules {
+
+  .product-info-stock-sku .configurable-variation-qty {
+    display: none;
+  }
+}
